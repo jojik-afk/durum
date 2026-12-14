@@ -1,0 +1,10 @@
+[project]
+name = "durum-prezentace"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "deedum",
+]
+
+[tool.uv.sources]
+deedum = { git = "https://github.com/mojzis/deedum" }
